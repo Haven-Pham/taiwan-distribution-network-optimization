@@ -5,7 +5,7 @@
 ![OR-Tools](https://img.shields.io/badge/OR--Tools-9.15-2a78d6)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
-**[Open the interactive map](https://haven-pham.github.io/taiwan-distribution-network-optimization/)** (English / 繁體中文)
+**[Open the interactive map](https://haven-pham.github.io/taiwan-distribution-network-optimization/)** (English / 繁體中文) · [繁體中文摘要](#繁體中文摘要)
 
 ## Overview
 
