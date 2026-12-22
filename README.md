@@ -1,5 +1,7 @@
 # Where Should a Distribution Centre Go? Network Design and Routing for Taiwan
 
+![Animated illustration: Townships, distribution centres, truck routes](https://raw.githubusercontent.com/Haven-Pham/Haven-Pham/main/assets/scenes/taiwan-distribution-network-optimization.svg)
+
 [![Reproducibility check](https://github.com/Haven-Pham/taiwan-distribution-network-optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/Haven-Pham/taiwan-distribution-network-optimization/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB)
 ![OR-Tools](https://img.shields.io/badge/OR--Tools-9.15-2a78d6)
